@@ -1576,8 +1576,7 @@
       "1-4人合作狩猎的物理玩法设计",
       "独立团队合作狩猎游戏的差异化",
       "年末联机合作新选择"
-    ],
-    "isNewToday": true
+    ]
   },
   {
     "id": 471,
@@ -1607,8 +1606,7 @@
       "流沙机制驱动的叙事冒险",
       "1920年代巴黎的美术与世界塑造",
       "独立叙事冒险的年末黑马"
-    ],
-    "isNewToday": true
+    ]
   },
   {
     "id": 472,
@@ -1638,8 +1636,7 @@
       "经典铁道经营模拟的终极版",
       "城市营造与铁路规划的深度策略",
       "老牌模拟IP在2026年末的更新"
-    ],
-    "isNewToday": true
+    ]
   },
   {
     "id": 473,
@@ -1670,8 +1667,7 @@
       "二战RTS经典合集的现代优化",
       "即时战术与弹道模拟的硬核体验",
       "老派RTS在年末的回归"
-    ],
-    "isNewToday": true
+    ]
   },
   {
     "id": 474,
@@ -1702,8 +1698,7 @@
       "科幻恐怖中的母性叙事",
       "飞船幽闭环境的恐怖塑造",
       "低价独立恐怖的小品推荐"
-    ],
-    "isNewToday": true
+    ]
   },
   {
     "id": 475,
@@ -1734,8 +1729,7 @@
       "硬核战术射击的装备与小队定制",
       "城市迷宫关卡的高压战斗",
       "独立战术射击的硬核向选择"
-    ],
-    "isNewToday": true
+    ]
   },
   {
     "id": 476,
@@ -1766,8 +1760,7 @@
       "温馨生活模拟与牧场经营的结合",
       "动物题材治愈游戏的年末选择",
       "Whitethorn Games发行的治愈系新作"
-    ],
-    "isNewToday": true
+    ]
   },
   {
     "id": 477,
@@ -1798,8 +1791,7 @@
       "钓鱼与洛夫克拉夫特式恐怖的融合",
       "叙事驱动的恐怖钓鱼体验",
       "独立恐怖游戏的题材创新"
-    ],
-    "isNewToday": true
+    ]
   },
   {
     "id": 478,
@@ -1830,8 +1822,7 @@
       "温馨航海合作的开放水域探索",
       "加勒比题材的轻松多人冒险",
       "Headup发行的合作独立新作"
-    ],
-    "isNewToday": true
+    ]
   },
   {
     "id": 479,
@@ -1861,8 +1852,7 @@
       "扮演僵尸的反向视角动作游戏",
       "休闲僵尸题材的轻松体验",
       "年末搞笑解压小品"
-    ],
-    "isNewToday": true
+    ]
   },
   {
     "id": 480,
@@ -1893,8 +1883,7 @@
       "1-4人合作的狗狗经营混乱乐趣",
       "宠物托管题材的合作模拟",
       "轻松友尽向的多人派对新选择"
-    ],
-    "isNewToday": true
+    ]
   },
   {
     "id": 481,
@@ -1925,8 +1914,7 @@
       "PS2复古风格的动作平台体验",
       "巫师召唤题材的奇异世界",
       "独立复古平台游戏的美术风格"
-    ],
-    "isNewToday": true
+    ]
   },
   {
     "id": 482,
@@ -1957,6 +1945,453 @@
       "温馨治愈的扫雪小游戏",
       "冬日氛围的轻松独立体验",
       "短篇治愈游戏的年末选择"
+    ]
+  },
+  {
+    "id": 483,
+    "name": "Airsoft Online",
+    "nameEn": "Airsoft Online",
+    "date": "2026-12-10",
+    "developer": "Pixomnia Studio",
+    "publisher": "Pixomnia Studio",
+    "genres": [
+      "第一人称射击",
+      "多人",
+      "战术",
+      "物理"
+    ],
+    "genreClass": "shooter",
+    "platforms": [
+      "Steam"
+    ],
+    "price": "待确认",
+    "chinese": false,
+    "hot": false,
+    "desc": "Pixomnia Studio开发的真实系Airsoft（仿真软气枪）团队对战FPS，强调自定义枪械、真实物理弹道和战术配合，为Airsoft爱好者提供虚拟训练场地。",
+    "priority": "medium",
+    "heatLevel": 2,
+    "officialUrl": "https://store.steampowered.com/app/2932450/Airsoft_Online/",
+    "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2932450/5e7e44cef7ab29bb3186a2a2628f8cae387c8d55/header.jpg?t=1795098892",
+    "topicAngles": [
+      "Airsoft小众爱好者群体的虚拟社区构建",
+      "战术FPS品类的细分赛道机会",
+      "物理模拟对射击游戏手感的差异化塑造"
+    ],
+    "isNewToday": true
+  },
+  {
+    "id": 484,
+    "name": "冬季度假村模拟器3",
+    "nameEn": "Winter Resort Simulator 3",
+    "date": "2026-12-10",
+    "developer": "Simuverse Interactive",
+    "publisher": "Aerosoft GmbH",
+    "genres": [
+      "模拟",
+      "拟真",
+      "驾驶",
+      "管理"
+    ],
+    "genreClass": "simulation",
+    "platforms": [
+      "Steam"
+    ],
+    "price": "待确认",
+    "chinese": false,
+    "hot": false,
+    "desc": "Aerosoft发行的冬季度假村模拟系列第三作，玩家管理完整的滑雪度假村运营，涵盖缆车调度、雪道维护、设备管理与游客服务。",
+    "priority": "low",
+    "heatLevel": 2,
+    "officialUrl": "https://store.steampowered.com/app/3764730/Winter_Resort_Simulator_3/",
+    "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764730/f9da7b53b865133b4d98bf5a1f4b84fcf57be43f/header.jpg?t=1796378745",
+    "topicAngles": [
+      " niche模拟品类的持续迭代路径",
+      "度假村运营模拟的管理深度设计",
+      "冬季题材模拟器的季节性营销窗口"
+    ],
+    "isNewToday": true
+  },
+  {
+    "id": 485,
+    "name": "SnowballZ",
+    "nameEn": "SNOWBALLZ",
+    "date": "2026-12-10",
+    "developer": "IndigoWare",
+    "publisher": "IndigoWare",
+    "genres": [
+      "多人",
+      "派对",
+      "欢乐",
+      "大逃杀"
+    ],
+    "genreClass": "action",
+    "platforms": [
+      "Steam"
+    ],
+    "price": "待确认",
+    "chinese": false,
+    "hot": false,
+    "desc": "轻松欢乐的多人雪球对战派对游戏，玩家操控雪球在雪地竞技场中互相撞击，支持本地和在线多人。",
+    "priority": "low",
+    "heatLevel": 1,
+    "officialUrl": "https://store.steampowered.com/app/5618230/SNOWBALLZ/",
+    "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/b75dfd6c4c9414aa3e5d33e4c9824bc4249c18f5/header.jpg?t=1796366628",
+    "topicAngles": [
+      "冬季派对小游戏的即时欢乐体验设计",
+      "本地多人合作类游戏的市场空间",
+      "低门槛派对游戏与主播生态的适配性"
+    ],
+    "isNewToday": true
+  },
+  {
+    "id": 486,
+    "name": "Geareo",
+    "nameEn": "Geareo",
+    "date": "2026-12-10",
+    "developer": "IndigoWare",
+    "publisher": "IndigoWare",
+    "genres": [
+      "抢先体验",
+      "物理",
+      "沙盒",
+      "模拟"
+    ],
+    "genreClass": "simulation",
+    "platforms": [
+      "Steam"
+    ],
+    "price": "待确认",
+    "chinese": false,
+    "hot": false,
+    "desc": "物理驱动的齿轮沙盒建造游戏，玩家用各种齿轮零件搭建精巧的机械装置，从简单的传动到复杂的自动流水线。",
+    "priority": "low",
+    "heatLevel": 1,
+    "officialUrl": "https://store.steampowered.com/app/4411580/Geareo/",
+    "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4411580/eac1d0d946dd2bef3964f97d43970c086ae0e381/header.jpg?t=1796715570",
+    "topicAngles": [
+      "物理沙盒建造类游戏的创造乐趣",
+      "STEAM教育与游戏化学习的结合",
+      "独立开发者在沙盒品类的差异化突围"
+    ],
+    "isNewToday": true
+  },
+  {
+    "id": 487,
+    "name": "DataCenter Tycoon",
+    "nameEn": "DataCenter Tycoon",
+    "date": "2026-12-10",
+    "developer": "ByteForge Studio",
+    "publisher": "ByteForge Studio",
+    "genres": [
+      "管理",
+      "建造",
+      "模拟",
+      "增量"
+    ],
+    "genreClass": "simulation",
+    "platforms": [
+      "Steam"
+    ],
+    "price": "待确认",
+    "chinese": false,
+    "hot": false,
+    "desc": "数据中心经营模拟游戏，玩家从零开始建设和运营数据中心，管理服务器部署、散热、电力供应和客户业务增长。",
+    "priority": "low",
+    "heatLevel": 1,
+    "officialUrl": "https://store.steampowered.com/app/5458740/DataCenter_Tycoon/",
+    "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458740/4757c6afc77e23dcaf083f1cd8d0662499523806/header.jpg?t=1796511752",
+    "topicAngles": [
+      "模拟经营新赛道：科技基建题材的可行性",
+      "数据中心运营知识的游戏化呈现",
+      "增量玩法与建造模拟的融合设计"
+    ],
+    "isNewToday": true
+  },
+  {
+    "id": 488,
+    "name": "Drink the Ocean",
+    "nameEn": "Drink the Ocean",
+    "date": "2026-12-11",
+    "developer": "Fizzbox",
+    "publisher": "Fizzbox",
+    "genres": [
+      "增量",
+      "挂机",
+      "第一人称",
+      "休闲"
+    ],
+    "genreClass": "simulation",
+    "platforms": [
+      "Steam"
+    ],
+    "price": "待确认",
+    "chinese": false,
+    "hot": false,
+    "desc": "第一人称休闲增量游戏，玩家扮演口渴的角色，通过点击和自动化机制逐渐喝干整个海洋的水，带有轻松幽默的设定和渐进式成长。",
+    "priority": "low",
+    "heatLevel": 1,
+    "officialUrl": "https://store.steampowered.com/app/3498670/Drink_the_Ocean/",
+    "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3498670/3ac4056041bcc4ceb93290370fb9865a11c84835/header.jpg?t=1796786758",
+    "topicAngles": [
+      "增量挂机类游戏的轻量化市场空间",
+      "第一人称视角对休闲品类的新鲜感提升",
+      "幽默概念驱动的独立游戏话题性塑造"
+    ],
+    "isNewToday": true
+  },
+  {
+    "id": 489,
+    "name": "Mourning Tide",
+    "nameEn": "Mourning Tide",
+    "date": "2026-12-11",
+    "developer": "Liquid Squid",
+    "publisher": "Black Lantern Collective",
+    "genres": [
+      "钓鱼",
+      "恐怖",
+      "单人",
+      "洛夫克拉夫特式"
+    ],
+    "genreClass": "horror",
+    "platforms": [
+      "Steam"
+    ],
+    "price": "待确认",
+    "chinese": false,
+    "hot": false,
+    "desc": "洛夫克拉夫特式钓鱼恐怖游戏，玩家驾船驶入被诅咒的海域，在钓取诡异海洋生物的同时揭开古老诅咒的真相。",
+    "priority": "medium",
+    "heatLevel": 3,
+    "officialUrl": "https://store.steampowered.com/app/2799050/Mourning_Tide/",
+    "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799050/16caf793c69b41fb6221589c99f20647af01fa3a/header.jpg?t=1796846736",
+    "topicAngles": [
+      "钓鱼+恐怖的跨品类融合创新",
+      "洛夫克拉夫特题材在独立游戏中的持续吸引力",
+      "第一人称恐怖氛围的海域叙事设计"
+    ],
+    "isNewToday": true
+  },
+  {
+    "id": 490,
+    "name": "阿道夫·希特勒 后室",
+    "nameEn": "Der Führer's Backrooms",
+    "date": "2026-12-11",
+    "developer": "Kawaii Kommando",
+    "publisher": "Kawaii Kommando",
+    "genres": [
+      "恐怖",
+      "冒险",
+      "心理恐怖",
+      "多人"
+    ],
+    "genreClass": "horror",
+    "platforms": [
+      "Steam"
+    ],
+    "price": "待确认",
+    "chinese": false,
+    "hot": false,
+    "desc": "以历史梗与后室（Backrooms）恐怖网络结合的多人恐怖冒险游戏，在超现实空间中寻找出路，带有黑色幽默与紧张求生元素。",
+    "priority": "low",
+    "heatLevel": 2,
+    "officialUrl": "https://store.steampowered.com/app/5415420/",
+    "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5415420/3bf51c7e2b10ad581332b2f356b4f49b22d29228/header.jpg?t=1796781862",
+    "topicAngles": [
+      "后室恐怖亚文化的游戏化表达",
+      "多人合作恐怖的社交恐惧设计",
+      "黑色幽默与历史梗的边界营销"
+    ],
+    "isNewToday": true
+  },
+  {
+    "id": 491,
+    "name": "Act Normal",
+    "nameEn": "Act Normal",
+    "date": "2026-12-15",
+    "developer": "Signal-Null",
+    "publisher": "Signal-Null",
+    "genres": [
+      "隐藏物体",
+      "派对游戏",
+      "玩家对战",
+      "心理"
+    ],
+    "genreClass": "collection",
+    "platforms": [
+      "Steam"
+    ],
+    "price": "待确认",
+    "chinese": false,
+    "hot": false,
+    "desc": "独特的社交推理派对游戏，玩家需在诡异的日常场景中正常行动，同时找出隐藏其中的异常者，融合了社交心理与悬疑解谜。",
+    "priority": "medium",
+    "heatLevel": 3,
+    "officialUrl": "https://store.steampowered.com/app/4929280/Act_Normal/",
+    "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg?t=1796821540",
+    "topicAngles": [
+      "社交推理派对游戏的创新玩法设计",
+      "心理恐怖与日常场景的反差美学",
+      "小众独立派对游戏的主播传播潜力"
+    ],
+    "isNewToday": true
+  },
+  {
+    "id": 492,
+    "name": "沙堡",
+    "nameEn": "Sand Castle",
+    "date": "2026-12-15",
+    "developer": "Zephyr Studio",
+    "publisher": "Zephyr Studio",
+    "genres": [
+      "休闲",
+      "沙盒",
+      "模拟",
+      "放松"
+    ],
+    "genreClass": "simulation",
+    "platforms": [
+      "Steam"
+    ],
+    "price": "待确认",
+    "chinese": false,
+    "hot": false,
+    "desc": "治愈休闲沙盒游戏，在虚拟海滩上自由建造精美的沙堡，没有时间压力，享受纯粹的创造放松体验。",
+    "priority": "low",
+    "heatLevel": 1,
+    "officialUrl": "https://store.steampowered.com/app/3216520/Sand_Castle/",
+    "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7db8d308395d2a111dbe026b5b064ee93e502d9a/header_schinese.jpg?t=1796490461",
+    "topicAngles": [
+      "治愈类沙盒游戏的无目标乐趣设计",
+      "模拟建造类与冥想放松类的融合",
+      "独立开发者如何把握轻量级治愈游戏节奏"
+    ],
+    "isNewToday": true
+  },
+  {
+    "id": 493,
+    "name": "樱之诗 −于樱之森上飞舞−",
+    "nameEn": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
+    "date": "2026-12-16",
+    "developer": "Makura",
+    "publisher": "Shiravune",
+    "genres": [
+      "视觉小说",
+      "冒险",
+      "剧情",
+      "哲学"
+    ],
+    "genreClass": "visual-novel",
+    "platforms": [
+      "Steam"
+    ],
+    "price": "¥298",
+    "chinese": true,
+    "hot": true,
+    "desc": "枕社（Makura）经典视觉小说名作海外中文版，由SCA-自执笔、狗神煌负责角色设计，荣获多项大奖。故事讲述停滞不前的草薙直哉与毅然前行的人们，在继承「话语与旋律」主题的基础上探讨幸福的真谛，以Full HD全高清画质呈现。",
+    "priority": "high",
+    "heatLevel": 4,
+    "officialUrl": "https://store.steampowered.com/app/4818880/Sakura_no_Uta_To_Dance_Over_the_Cherry_Blossoms/",
+    "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/a1b16bae84c9daf9edbb37ccd87f1b6fb47a3c0c/header.jpg?t=1792112407",
+    "topicAngles": [
+      "日本经典Galgame海外发行的本地化挑战",
+      "SCA-自叙事哲学在华语市场的接受度",
+      "FHD重制版的视觉升级对老作品生命力的延续"
+    ],
+    "isNewToday": true
+  },
+  {
+    "id": 494,
+    "name": "50 Trillion Grains Of Sand",
+    "nameEn": "50 Trillion Grains Of Sand",
+    "date": "2026-12-16",
+    "developer": "Shy Gekko",
+    "publisher": "Shy Gekko",
+    "genres": [
+      "增量",
+      "模拟",
+      "采矿",
+      "在线合作"
+    ],
+    "genreClass": "simulation",
+    "platforms": [
+      "Steam"
+    ],
+    "price": "待确认",
+    "chinese": false,
+    "hot": false,
+    "desc": "以「50万亿颗沙粒」为目标的大型增量模拟游戏，玩家经营沙矿生产，与全球玩家合作或竞争，在沙粒生产的宏大数字中寻找乐趣。",
+    "priority": "low",
+    "heatLevel": 2,
+    "officialUrl": "https://store.steampowered.com/app/5589520/50_Trillion_Grains_Of_Sand/",
+    "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589520/1ccbf518d8d5b1df15b5103c9ddb54ea6f134756/header.jpg?t=1796736063",
+    "topicAngles": [
+      "增量类游戏的宏大数字叙事设计",
+      "在线合作/竞争机制对休闲游戏的增强",
+      "创意概念驱动独立游戏的病毒式传播潜力"
+    ],
+    "isNewToday": true
+  },
+  {
+    "id": 495,
+    "name": "Ant Mill Inc",
+    "nameEn": "Ant Mill Inc",
+    "date": "2026-12-18",
+    "developer": "NorthStarLight",
+    "publisher": "NorthStarLight",
+    "genres": [
+      "模拟",
+      "殖民模拟",
+      "增量",
+      "策略"
+    ],
+    "genreClass": "simulation",
+    "platforms": [
+      "Steam"
+    ],
+    "price": "待确认",
+    "chinese": false,
+    "hot": false,
+    "desc": "黑暗风格的蚂蚁殖民地增量经营游戏，玩家从一只蚂蚁开始，逐步壮大蚁群，收集食物、对抗敌人，最终吞噬整个世界。",
+    "priority": "medium",
+    "heatLevel": 3,
+    "officialUrl": "https://store.steampowered.com/app/3399660/Ant_Mill_Inc/",
+    "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3399660/8fb96b1c1cb40a304579f16de9d58a844a840653/header.jpg?t=1795979079",
+    "topicAngles": [
+      "蚂蚁殖民地题材的策略经营深度设计",
+      "黑暗风格对萌系生物题材的反差包装",
+      "增量+殖民模拟双玩法融合的节奏把控"
+    ],
+    "isNewToday": true
+  },
+  {
+    "id": 496,
+    "name": "Deliverance Protocol: Ironrot",
+    "nameEn": "Deliverance Protocol: Ironrot",
+    "date": "2026-12-18",
+    "developer": "1ncors",
+    "publisher": "1ncors",
+    "genres": [
+      "冒险",
+      "独立",
+      "剧情",
+      "解谜"
+    ],
+    "genreClass": "adventure",
+    "platforms": [
+      "Steam"
+    ],
+    "price": "待确认",
+    "chinese": false,
+    "hot": false,
+    "desc": "1ncors开发的独立冒险解谜游戏，玩家在被腐化的机械世界中执行救赎协议，探索Ironrot腐化区域，解开谜题并寻找出路。",
+    "priority": "low",
+    "heatLevel": 2,
+    "officialUrl": "https://store.steampowered.com/app/4054200/Deliverance_Protocol_Ironrot/",
+    "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4054200/aa6faf1c8a779c3aa9d9ee3bf8d4160793cca45d/header.jpg?t=1796317338",
+    "topicAngles": [
+      "机械腐化题材对末日美学的新诠释",
+      "独立开发者如何构建独特世界观",
+      "解谜冒险品类的创新叙事手法"
     ],
     "isNewToday": true
   }
